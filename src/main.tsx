@@ -31,7 +31,7 @@ function Shell({ children }: { children: React.ReactNode }) {
 }
 
 function Home() {
-  return <Shell><section className="hero"><span className="kicker">Гра, де приблизно — вже непогано</span><h1>А наскільки<br/><em>ви помиляєтесь?</em></h1><p>Вгадуйте числа з історії музею. Перемагає той, хто найближче. Хто найдалі — отримує музейний вирок.</p><div className="actions"><Link className="btn primary icon-button" to="/host">Я ведучий <ArrowRight className="ui-icon" size={17}/></Link><Link className="btn outline icon-button" to="/join">Приєднатися до гри</Link><Link className="btn outline icon-button" to="/admin"><BookOpen className="ui-icon" size={16}/> Банк запитань</Link></div></section></Shell>
+  return <Shell><section className="hero"><span className="kicker">Гра, де приблизно — вже непогано</span><h1>Наскільки<br/><em>ви помиляєтесь?</em></h1><p>Вгадуйте числа з історії музею. Перемагає той, хто найближче. Хто найдалі — отримує музейний вирок.</p><div className="actions"><Link className="btn primary icon-button" to="/host">Я ведучий <ArrowRight className="ui-icon" size={17}/></Link><Link className="btn outline icon-button" to="/join">Приєднатися до гри</Link><Link className="btn outline icon-button" to="/admin"><BookOpen className="ui-icon" size={16}/> Банк запитань</Link></div></section></Shell>
 }
 
 function useLive(code: string | undefined, identity: Record<string, unknown>) {
